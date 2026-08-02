@@ -3,8 +3,13 @@ namespace PayFlow.Domain.Entities;
 
 public class Transfer : EntityBase
 {
-    public required string PayerWalletKey { get; set; }
-    public required string PayeeWalletKey { get; set; }
+    public Guid PayerWalletId { get; set; }
+    public Wallet PayerWallet { get; set; } = null!;
+
+    public Guid PayeeWalletId { get; set; }
+    public Wallet PayeeWallet { get; set; } = null!;
+
     public decimal Amount { get; set; }
+
     public ETransferStatus Status { get; set; }
 }
