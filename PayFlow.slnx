@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Backend/">
+    <Project Path="src/Backend/PayFlow.API/PayFlow.API.csproj" />
+    <Project Path="src/Backend/PayFlow.Application/PayFlow.Application.csproj" />
+    <Project Path="src/Backend/PayFlow.Domain/PayFlow.Domain.csproj" />
+    <Project Path="src/Backend/PayFlow.Infrastructure/PayFlow.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
