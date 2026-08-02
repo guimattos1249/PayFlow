@@ -5,7 +5,11 @@ namespace PayFlow.Infrastructure.DataAccess;
 
 public class PayFlowDbContext : DbContext
 {
-    public PayFlowDbContext(DbContextOptions options): base(options) { }
+    public PayFlowDbContext(
+        DbContextOptions<PayFlowDbContext> options)
+        : base(options)
+    {
+    }
 
     public DbSet<User> Users { get; set; }
     public DbSet<Wallet> Wallets { get; set; }

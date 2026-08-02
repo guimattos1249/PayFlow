@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\PayFlow.Domain\PayFlow.Domain.csproj" />
+  </ItemGroup>
+
 </Project>
